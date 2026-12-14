@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | MOCHA HOUSE</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">MOCHA <span>HOUSE</span></a>
+            <button type="button" id="nav-toggle" class="nav-toggle" aria-controls="main-nav"
+                aria-expanded="false">Menu</button>
+            <nav id="main-nav" class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="index.html#menu">Drinks</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="cart.html">Cart <span id="cart-count" class="cart-count">0</span></a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <h1>Checkout</h1>
+            <p>Enter your delivery details.</p>
+        </section>
+
+        <div class="section">
+            <div class="container checkout-layout">
+                <form id="checkout-form" class="form-card" novalidate>
+                    <h2>Customer information</h2>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fullName">Full name *</label>
+                            <input id="fullName" type="text" maxlength="100" autocomplete="name"
+                                aria-describedby="fullName-error">
+                            <span id="fullName-error" class="field-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Mobile number *</label>
+                            <input id="phone" type="tel" maxlength="20" autocomplete="tel" placeholder="01XXXXXXXXX"
+                                aria-describedby="phone-error">
+                            <span id="phone-error" class="field-error"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="governorate">Governorate *</label>
+                            <select id="governorate" aria-describedby="governorate-error">
+                                <option value="">Select governorate</option>
+                                <option>Alexandria</option>
+                                <option>Aswan</option>
+                                <option>Assiut</option>
+                                <option>Beheira</option>
+                                <option>Beni Suef</option>
+                                <option>Cairo</option>
+                                <option>Dakahlia</option>
+                                <option>Damietta</option>
+                                <option>Fayoum</option>
+                                <option>Gharbia</option>
+                                <option>Giza</option>
+                                <option>Ismailia</option>
+                                <option>Kafr El Sheikh</option>
+                                <option>Luxor</option>
+                                <option>Matrouh</option>
+                                <option>Minya</option>
+                                <option>Monufia</option>
+                                <option>New Valley</option>
+                                <option>North Sinai</option>
+                                <option>Port Said</option>
+                                <option>Qalyubia</option>
+                                <option>Qena</option>
+                                <option>Red Sea</option>
+                                <option>Sharqia</option>
+                                <option>Sohag</option>
+                                <option>South Sinai</option>
+                                <option>Suez</option>
+                            </select>
+                            <span id="governorate-error" class="field-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="city">City / district *</label>
+                            <input id="city" type="text" maxlength="80" aria-describedby="city-error">
+                            <span id="city-error" class="field-error"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="address">Full address *</label>
+                        <textarea id="address" maxlength="300" placeholder="Street, building, floor and apartment"
+                            aria-describedby="address-error"></textarea>
+                        <span id="address-error" class="field-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="notes">Additional notes</label>
+                        <textarea id="notes" maxlength="300" placeholder="Optional"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-block">Place order</button>
+                    <a href="cart.html" class="btn btn-outline btn-block">Back to cart</a>
+                    <p class="form-note"></p>
+                </form>
+
+                <aside id="checkout-summary" class="summary-card">
+                    <h2>Your order</h2>
+                    <p>Loading...</p>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>MOCHA HOUSE</h3>
+                <p>Good coffee, good mood.</p>
+            </div>
+            <div>
+                <h3>Explore</h3>
+                <a href="index.html#menu">Drinks</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div>
+                <h3>Your order</h3>
+                <a href="cart.html">Cart</a>
+                <a href="checkout.html">Checkout</a>
+                <a href="invoice.html">Last invoice</a>
+            </div>
+        </div>
+        <div class="footer-bottom">© 2026 MOCHA HOUSE by Moataz Waleed</div>
+    </footer>
+
+    <script src="../js/app.js"></script>
+</body>
+
+</html>

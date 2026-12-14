@@ -1,0 +1,284 @@
+[
+    {
+        "id": 1,
+        "name": "Espresso",
+        "category": "Hot Coffee",
+        "description": "A rich and concentrated espresso shot prepared from carefully selected coffee beans. Bold, aromatic and perfect for true coffee lovers.",
+        "shortDescription": "Pure, bold and aromatic coffee.",
+        "price": 50,
+        "image": "Espresso.jpg",
+        "ingredients": [
+            "Fresh espresso beans",
+            "Hot water"
+        ]
+    },
+    {
+        "id": 2,
+        "name": "Cappuccino",
+        "category": "Hot Coffee",
+        "description": "A classic Italian coffee combining rich espresso, steamed milk and a beautifully smooth layer of milk foam.",
+        "shortDescription": "Espresso with silky milk foam.",
+        "price": 75,
+        "image": "Cappuccino.jpg",
+        "ingredients": [
+            "Espresso",
+            "Steamed milk",
+            "Milk foam"
+        ]
+    },
+    {
+        "id": 3,
+        "name": "Cafe Latte",
+        "category": "Hot Coffee",
+        "description": "A smooth and creamy coffee made with freshly brewed espresso and perfectly steamed milk.",
+        "shortDescription": "Smooth espresso and creamy milk.",
+        "price": 80,
+        "image": "Cafe Latte.jpg",
+        "ingredients": [
+            "Espresso",
+            "Steamed milk"
+        ]
+    },
+    {
+        "id": 4,
+        "name": "Flat White",
+        "category": "Hot Coffee",
+        "description": "A premium espresso-based drink with velvety steamed milk and delicate microfoam.",
+        "shortDescription": "Rich espresso with silky microfoam.",
+        "price": 80,
+        "image": "Flat White.jpg",
+        "ingredients": [
+            "Espresso",
+            "Microfoam milk"
+        ]
+    },
+    {
+        "id": 5,
+        "name": "Hot Mocha",
+        "category": "Hot Coffee",
+        "description": "A delicious combination of rich espresso, smooth chocolate and steamed milk.",
+        "shortDescription": "Espresso meets rich chocolate.",
+        "price": 90,
+        "image": "Hot Mocha.jpg",
+        "ingredients": [
+            "Espresso",
+            "Chocolate",
+            "Steamed milk"
+        ]
+    },
+    {
+        "id": 6,
+        "name": "Americano",
+        "category": "Hot Coffee",
+        "description": "A timeless coffee classic made by combining espresso with hot water for a smooth and balanced taste.",
+        "shortDescription": "A classic and balanced coffee.",
+        "price": 55,
+        "image": "Americano.jpg",
+        "ingredients": [
+            "Espresso",
+            "Hot water"
+        ]
+    },
+    {
+        "id": 7,
+        "name": "Iced Americano",
+        "category": "Iced Coffee",
+        "description": "Refreshing espresso combined with cold water and ice for a clean, crisp coffee experience.",
+        "shortDescription": "Refreshing chilled espresso.",
+        "price": 65,
+        "image": "Iced Americano.jpg",
+        "ingredients": [
+            "Espresso",
+            "Cold water",
+            "Ice"
+        ]
+    },
+    {
+        "id": 8,
+        "name": "Iced Spanish Latte",
+        "category": "Iced Coffee",
+        "description": "A creamy iced coffee combining espresso, fresh milk and sweet condensed milk.",
+        "shortDescription": "Creamy coffee with condensed milk.",
+        "price": 95,
+        "image": "Iced Spanish Latte.jpg",
+        "ingredients": [
+            "Espresso",
+            "Milk",
+            "Condensed milk",
+            "Ice"
+        ]
+    },
+    {
+        "id": 9,
+        "name": "Iced Caramel Latte",
+        "category": "Iced Coffee",
+        "description": "A refreshing iced latte made with espresso, cold milk and delicious caramel sauce.",
+        "shortDescription": "Iced coffee with caramel.",
+        "price": 95,
+        "image": "Iced Caramel Latte.jpg",
+        "ingredients": [
+            "Espresso",
+            "Milk",
+            "Caramel",
+            "Ice"
+        ]
+    },
+    {
+        "id": 10,
+        "name": "Iced Mocha",
+        "category": "Iced Coffee",
+        "description": "A chilled chocolate coffee combining espresso, rich chocolate, fresh milk and ice.",
+        "shortDescription": "Chilled espresso and chocolate.",
+        "price": 95,
+        "image": "Iced Mocha.jpg",
+        "ingredients": [
+            "Espresso",
+            "Chocolate",
+            "Milk",
+            "Ice"
+        ]
+    },
+    {
+        "id": 11,
+        "name": "Cold Brew",
+        "category": "Iced Coffee",
+        "description": "Coffee slowly extracted with cold water to create a naturally smooth and refreshing drink.",
+        "shortDescription": "Slow brewed and refreshing.",
+        "price": 85,
+        "image": "Cold Brew.jpg",
+        "ingredients": [
+            "Coffee beans",
+            "Cold water",
+            "Ice"
+        ]
+    },
+    {
+        "id": 12,
+        "name": "Caramel Frappe",
+        "category": "Frappes",
+        "description": "A delicious blended drink with coffee, creamy milk, ice and rich caramel flavor.",
+        "shortDescription": "Blended coffee and caramel.",
+        "price": 110,
+        "image": "Caramel Frappe.jpg",
+        "ingredients": [
+            "Coffee",
+            "Milk",
+            "Caramel",
+            "Ice",
+            "Whipped cream"
+        ]
+    },
+    {
+        "id": 13,
+        "name": "Chocolate Frappe",
+        "category": "Frappes",
+        "description": "A rich chocolate blended drink with milk and ice for an indulgent creamy experience.",
+        "shortDescription": "Rich and creamy chocolate.",
+        "price": 110,
+        "image": "Chocolate Frappe.jpg",
+        "ingredients": [
+            "Chocolate",
+            "Milk",
+            "Ice",
+            "Whipped cream"
+        ]
+    },
+    {
+        "id": 14,
+        "name": "Vanilla Frappe",
+        "category": "Frappes",
+        "description": "A smooth and refreshing vanilla blended drink with a creamy texture and delicate sweetness.",
+        "shortDescription": "Smooth vanilla and creamy milk.",
+        "price": 105,
+        "image": "Vanilla Frappe.jpg",
+        "ingredients": [
+            "Vanilla",
+            "Milk",
+            "Ice",
+            "Whipped cream"
+        ]
+    },
+    {
+        "id": 15,
+        "name": "Iced Matcha Latte",
+        "category": "Non-Coffee & Tea",
+        "description": "A refreshing Japanese-inspired matcha drink prepared with premium green tea powder, milk and ice.",
+        "shortDescription": "Premium matcha with cold milk.",
+        "price": 110,
+        "image": "Iced Matcha Latte.jpg",
+        "ingredients": [
+            "Matcha powder",
+            "Milk",
+            "Ice"
+        ]
+    },
+    {
+        "id": 16,
+        "name": "Iced Chocolate",
+        "category": "Non-Coffee & Tea",
+        "description": "A delicious cold chocolate drink prepared with smooth milk and rich chocolate flavor.",
+        "shortDescription": "Cold and creamy chocolate.",
+        "price": 90,
+        "image": "Iced Chocolate.jpg",
+        "ingredients": [
+            "Chocolate",
+            "Milk",
+            "Ice"
+        ]
+    },
+    {
+        "id": 17,
+        "name": "Strawberry Milkshake",
+        "category": "Non-Coffee & Tea",
+        "description": "A creamy strawberry milkshake blended with fresh strawberry flavor, milk and ice cream.",
+        "shortDescription": "Creamy strawberry delight.",
+        "price": 100,
+        "image": "Strawberry Milkshake.jpg",
+        "ingredients": [
+            "Strawberry",
+            "Milk",
+            "Vanilla ice cream"
+        ]
+    },
+    {
+        "id": 18,
+        "name": "Fresh Lemon Mint",
+        "category": "Non-Coffee & Tea",
+        "description": "A refreshing combination of fresh lemon juice, aromatic mint leaves and ice.",
+        "shortDescription": "Fresh lemon with cool mint.",
+        "price": 75,
+        "image": "Fresh Lemon Mint.jpg",
+        "ingredients": [
+            "Fresh lemon",
+            "Mint",
+            "Water",
+            "Ice"
+        ]
+    },
+    {
+        "id": 19,
+        "name": "Classic Tea",
+        "category": "Non-Coffee & Tea",
+        "description": "Traditional black tea prepared with carefully selected tea leaves and hot water.",
+        "shortDescription": "Traditional black tea.",
+        "price": 35,
+        "image": "Classic Tea.jpg",
+        "ingredients": [
+            "Black tea",
+            "Hot water"
+        ]
+    },
+    {
+        "id": 20,
+        "name": "Green Tea",
+        "category": "Non-Coffee & Tea",
+        "description": "A light and refreshing green tea with a naturally delicate taste and gentle aroma.",
+        "shortDescription": "Light and delicate green tea.",
+        "price": 40,
+        "image": "Green Tea.jpg",
+        "ingredients": [
+            "Green tea",
+            "Hot water"
+        ]
+    }
+]
